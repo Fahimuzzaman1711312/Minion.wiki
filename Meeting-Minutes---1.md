@@ -1,6 +1,10 @@
 # Meeting Minutes
+***
+
 
 ### Date/Location: 05-12-2020, Google Meet
+***
+
 
 
 ### Attendees: 
@@ -10,17 +14,25 @@
 * >  Naimur Rahman(NR), 
 * > Ibne Farhan Ishrak(IF).
 
+***
+
  
 ### Start Time: [10:00PM]..............            End Time: [12:23AM]
 
+***
+
 
 ## Decisions
-=========
+
+***
+
 ### Project ideas:
 
 To create website
 To make this dynamic
 To make it more functional in one platform
+***
+
 
 ### Languages:
 
@@ -30,6 +42,8 @@ To make it more functional in one platform
 
 ### Frameworks:   Bootstrap
 
+***
+
 ### Actions:
  1. Create a Trello board, Slack and Github account.
   2. Allocations :
@@ -38,23 +52,11 @@ To make it more functional in one platform
 
 
 
+***
+
 
 ### Action Allocated team member(s) deadline:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-          
 
 
 
