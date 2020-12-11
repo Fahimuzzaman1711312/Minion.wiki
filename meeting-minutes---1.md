@@ -1,10 +1,8 @@
+### Meeting Minutes
 
+ # Date/Location: 05-12-2020, Google Meet
 
-                                  ### Meeting Minutes
-
-Date/Location: 05-12-2020, Google Meet
-
-Attendees: 
+# Attendees: 
 
 Fahimuzzaman (FM), 
 Shad Shahriar Arnob(AS),
@@ -59,7 +57,11 @@ IF,  NR
 
 
 
-
+Column 1 Header | Column 2 Header | Column 3 Header |
+| --------------- | --------------- | --------------- |
+| Fahim Column 1 | Row 1 Column 2 | Row 1 Column 3 |
+| Arnob Column 1 | Row 2 Column 2 | Row 2 Column 3 |
+| Nayeem Column 1 | Row 3 Column 2 | Row 3 Column 3 |
 
 
 
