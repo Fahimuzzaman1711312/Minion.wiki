@@ -1,1 +1,1 @@
-.
+### DB Schema![Database Schema](https://github.com/Fahimuzzaman1711312/Many-in-One/blob/main/DB%20Schema.png)
