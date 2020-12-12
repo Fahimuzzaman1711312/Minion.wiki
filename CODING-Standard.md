@@ -237,7 +237,7 @@ While this operator does exist in Core, it is often used lazily instead of doing
 ***
 
 
-# CSS
+# CSS Coding Standard
 
 ### Formatting
 All CSS documents must use two spaces for indentation and files should have no trailing whitespace. Other formatting rules:
