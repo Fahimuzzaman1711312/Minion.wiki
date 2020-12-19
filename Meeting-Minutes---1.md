@@ -46,9 +46,9 @@ To make it more functional in one platform
 
 ### Actions:
  1. Create a Trello board, Slack and Github account.
-  2. Allocations :
-                          a. Code Standard.
-                          b. Documentation Tool.
+  2. Allocations :<br>
+*   Code Standard.
+*   Documentation Tool.
 
 
 
