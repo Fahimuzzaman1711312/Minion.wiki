@@ -26,5 +26,11 @@ The next 1 weeks, we are going to work on a use case details and UI draft.
 
 ***
 
+Name  |  Initial |  Appointed Work |Extended work 
+| --------------- | --------------- | --------------- |--------------- |
+| Fahimuzzaman | FM | HomePage UI| USE CASE Details|
+| Shad Shahriar Arnob | AS | HomePage UI |USE CASE Details|
+| Naimur Rahman| NR| Documentation Tool |USE CASE Details|
+| Ibne Farhan Ishrak | IF| Documentation Tool |USE CASE Details|
 
 
