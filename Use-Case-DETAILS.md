@@ -39,21 +39,21 @@
 * Client can `post` on website for his/her `desire` driver .
 
 ### Exception:
-* Too many server request is not controllable for the server.
-* Too much user at a same time can cause server traffic.
-* User Input error.
+* Too `many server reques`t is not controllable for the server.
+* Too much user at a same time can cause `server traffic`.
+* User Input `error`.
 
 ### Precondition:
 * Users (Client/Driver) can read and write `English`.
-* Users(Client/Driver) have devices that support internet service.
-* Users (Client/Driver)have internet connection.
-* Users (Client/Driver)are familiar with web browsing and can interact with website.
-* Users(Client/Driver) have registered on the system.
-* Users (Client/Driver)have to log into the system for posting or accepting for their service.
+* Users(Client/Driver) have devices that support `Internet service`.
+* Users (Client/Driver)have Internet connection by `GPRS or WIFI`.
+* Users (Client/Driver)are familiar with `web browsing`and can interact with website.
+* Users(Client/Driver) have `registered` on the system.
+* Users (Client/Driver)have to `log into the system `for posting or accepting for their service.
 
 
 ### Postcondition:
 
-* **Successful:** Client/Driver can post or accept the job successfully.
-* **Unsuccessful:** Due to server problem Client/Driver can post or accept the job and showing `error` message and ask for rechecking `Email`/`Username` and `Password ` please.
-* **Exception:** Stay in the same page if possible.
+* **Successful:** Client/Driver can `post or accept` the job successfully.
+* **Unsuccessful:** Due to server problem Client/Driver `can't post or accept` the job and showing `error` message and ask for rechecking `Email`/`Username` and `Password ` please.
+* **Exception:** Stay in the `same page` if possible.
