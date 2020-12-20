@@ -10,9 +10,9 @@
 
 ### Exception:
 
-* Too many server request are not controllable for the server.
-* Too much user at a same time can cause server traffic.
-* User Input error.
+* Too `many server request` are not controllable for the server.
+* Too much user at a same time can cause `server traffic`.
+* User `Input error`.
 
 ### Precondition:
 
