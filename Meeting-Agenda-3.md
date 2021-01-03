@@ -1,4 +1,4 @@
-### Date/Location: 03-12-2020, Google Meet
+### Date/Location: 03-01-2021, Google Meet
 ***
 # Information Updates/Reminders
 * The next two week, we are going to work on building our database.
