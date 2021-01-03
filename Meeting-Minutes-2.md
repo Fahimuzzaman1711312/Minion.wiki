@@ -25,16 +25,22 @@
 ## Decisions
 
 ***
-* HTML, 
-* CSS , 
-* PHP <BR>
-standard format for coding will be used as Coding standard for the project.(sample format is uploaded in Slack and GitHub Wiki)<br>
-* Documentation tool “________” is selected for the project.
+* `HTML,``CSS ,`  `PHP ` standard format for coding will be used as Coding Standard for the project <BR>
+(sample format is uploaded in Slack and GitHub Wiki)<br>
+* Documentation tool  is not  selected yet for the project.
 # Actions
+* Complete Documentation Tool
+* Complete Use case diagram.
+* Complete Use case details.
+* Complete UI draft for each function.
+
 
 Action           |Allocated team member(s) |Deadline |
 | --------------- | --------------- | --------------- |
+| Documentation Tool| IF, NR| 23-12-2020|
 | Use Case Details | FM, AS, IF, NR| 21-12-2020|
+| Use Case Diagram | FM, AS, IF, NR| 22-12-2020|
+
 | Create A Draft UI Design for "Admin" Use Case | FM| 22- 12 - 2020|
 | Create A Draft UI Design for "Maid" Use Case | FM| 22-12-2020|
 | Create A Draft UI Design for "User" Use Case | AS| 22- 12 - 2020|
