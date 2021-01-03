@@ -16,12 +16,10 @@
 ***
 
  ### Database:
-MySQL Database Service is a fully managed database service to deploy cloud- native applications. So we want that
- "MySql" will be the source for storing data.  
-
+MySQL Database Service is a fully managed database service to deploy cloud- native applications. 
  ### Frameworks:
 
- Bootstrap is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile-first websites. For better purposes we are going to use "Bootstrap" for framework in our project.
+ Bootstrap is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile-first websites. 
 ***
 
 
