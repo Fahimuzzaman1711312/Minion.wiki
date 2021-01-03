@@ -28,8 +28,8 @@
 
 ### Project ideas:
 
-* Hyper Text Markup Language (HTML) is selected for the project.
-* Bootstrap  is selected as a FrameWork.
+* Hyper Text Markup Language `(HTML)` is selected for the project. We will also use `CSS,` `PHP`in our project for better development.
+* `Bootstrap`  is selected as a FrameWork.
 
 
 ***
