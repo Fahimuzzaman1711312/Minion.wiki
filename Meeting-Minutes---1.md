@@ -28,27 +28,18 @@
 
 ### Project ideas:
 
-To create website
-To make this dynamic
-To make it more functional in one platform
-***
+* Hyper Text Markup Language (HTML) is selected for the project.
+* Bootstrap  is selected as a FrameWork.
 
-
-### Languages:
-
-* HTML,
-* CSS,
-* PHP,
-
-### Frameworks:   Bootstrap
 
 ***
 
 ### Actions:
  1. Create a Trello board, Slack and Github account.
   2. Allocations :<br>
-*   Code Standard.
-*   Documentation Tool.
+* Research about at least two coding standards.
+* Come up with at least one Documentation Tool (two if possible).
+
 
 
 
@@ -62,9 +53,9 @@ To make it more functional in one platform
 
 Action           |Allocated team member(s) |Deadline |
 | --------------- | --------------- | --------------- |
-| Action-01 | FM, AS, IF, NR| 27-11-2020|
-|Action-02 | FM, AS | 02- 12 - 2020|
-|  | IF,  NR| "|
+| Research Coding Standard  | FM, AS, | 27-11-2020|
+|Documentation Tool | IF, NR | 02- 12 - 2020|
+
 
 
 
