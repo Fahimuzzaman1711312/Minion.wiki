@@ -25,8 +25,7 @@
 ## Decisions
 
 ***
-* `HTML,` `CSS ,`  `PHP ` standard format for coding will be used as Coding Standard for the project <BR>
-(sample format is uploaded in Slack and GitHub Wiki)<br>
+* `HTML,` `CSS ,`  `PHP ` standard format for coding will be used as Coding Standard for the project.(sample format is uploaded in Slack and GitHub Wiki)<br>
 * Documentation tool  is not  selected yet for the project.
 # Actions
 * Complete Documentation Tool
