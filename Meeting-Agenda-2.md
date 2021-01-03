@@ -7,12 +7,14 @@
 
 # Information Updates/Reminders
 
-The next 1 weeks, we are going to work on a use case details and UI draft.
+* The next 1/2 weeks, we are going to work on a Use Case Details, Use Case Diagram  and UI draft.
+* Documentation tool is not completed yet
 
 ***
 # Decisions Needed
 
 * Decision about the project's individual part. 
+* Decision about the Coding Standard that the team will be using in the project.
 * Decision about the Documentation Tool that the team will use in the project.
 
 # General Items
