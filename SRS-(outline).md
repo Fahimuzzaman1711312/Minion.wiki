@@ -95,6 +95,13 @@ Operating environment for Minion service is as listed below:<br>
 * Users have devices that support internet service.
 * Users have internet connection .
 * Users are familiar with web browsing and can interact with website
+
+### User
+a.Now a day everyone is so much busy with their works. That's why everyone wants to find a suitable worker to get help in their life. This website is for hiring the best Driver and Maid.<br>
+b.If a user wants a Drive, he will find that many verified Drivers with the review from their previous jobs. They also will able to see their address, salary, gender, ID number. That's why they will find a trusted and comfortable driver.<br>
+c.If a user wants a Maid, he will find that many verified Maids with the review from their previous jobs. They also will able to see their address, salary, gender, ID number. That's why they will find a trusted and comfortable Maid.<br>
+
+
 ### Maid
 a. The potential maid you are bringing is a TOTAL STRANGER. As much as you think you can trust thisperson based on references, assurance by the agency, background check e.t.c, the fact remains that, you aremeeting this person for the first time, and are about to let the person into your home. Therefore, attention must be given to everything, the same way you will guard your most prized possessions, until you get to that point when you can be comfortable.<br>
 b. Every home is DIFFERENT. While experience is a bonus, please have in mind that your home is dif-ferent. For you to assume that because this person has worked in ten houses before, so she will automaticallyknow what to do and how to operate won’t be to your benefit. Your maid has to be taught.<br>
