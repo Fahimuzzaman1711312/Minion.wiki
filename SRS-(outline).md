@@ -101,7 +101,10 @@ a.Now a day everyone is so much busy with their works. That's why everyone wants
 b.If a user wants a Drive, he will find that many verified Drivers with the review from their previous jobs. They also will able to see their address, salary, gender, ID number. That's why they will find a trusted and comfortable driver.<br>
 c.If a user wants a Maid, he will find that many verified Maids with the review from their previous jobs. They also will able to see their address, salary, gender, ID number. That's why they will find a trusted and comfortable Maid.<br>
 
-
+### Driver
+a.Finding a good driver is not easy. If someone find good and budget driver, it will be so useful for him.<be>
+b. There will be no issue for salary ,bonus or tips. Because everything will be fixed from the beginning.<be>
+c.Driver will get his job by his following review. Thas why drivers will need to give a good service to get a good review.<br>
 ### Maid
 a. The potential maid you are bringing is a TOTAL STRANGER. As much as you think you can trust thisperson based on references, assurance by the agency, background check e.t.c, the fact remains that, you aremeeting this person for the first time, and are about to let the person into your home. Therefore, attention must be given to everything, the same way you will guard your most prized possessions, until you get to that point when you can be comfortable.<br>
 b. Every home is DIFFERENT. While experience is a bonus, please have in mind that your home is dif-ferent. For you to assume that because this person has worked in ten houses before, so she will automaticallyknow what to do and how to operate won’t be to your benefit. Your maid has to be taught.<br>
@@ -131,6 +134,24 @@ For the front end, we will be using HTML, CSS, JavaScript, Bootstrap. This enabl
 ### 3.1.2  Back-end
 PHP will be used as the website’s backend. It is very simple and easy to use compared to other scriptinglanguages. It is faster than other scripting languages, e.g., asp and jsp.PHP code will be run on every platform,Linux, Unix, Mac OS X, Windows.PHP provides access logging by creating the summary of recent accesses for the user.
 ### 3.1.3 User Story
+
+* As a User,<br>
+I want to hire Driver so that, I can get desire service from him.<br>
+**Confirmation:**<br>
+a. User has put his/her name, age, location, NID number/Birth Certificate number, contact number, email into book his/ her desire person.<br>
+b. User can view the list of maid which has available for hiring.<br>
+c. User can get notify to find their location.<br>
+d. User will get a pop up for Driver service.<br>
+
+* As a User,<br>
+I want to get Driver job so that, I can give desire service to my clients.<br>
+**Confirmation:** <br>
+a. User has put his/her name, age, location, NID number/Birth Certificate number, contact number, email idto book his/ her desire person.<br>
+b. User can get notify to find their job’s location.<br>
+c. Maid can also view the post which he/she also looking for.<br>
+d. Maid will get a pop up for Driver service.<br>
+
+
 * As a User,<br>
 I want to hire Maid so that, I can get desire service from him.<br>
 **Confirmation:**<br>
