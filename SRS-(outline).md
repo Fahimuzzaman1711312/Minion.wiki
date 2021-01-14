@@ -102,9 +102,10 @@ b.If a user wants a Drive, he will find that many verified Drivers with the revi
 c.If a user wants a Maid, he will find that many verified Maids with the review from their previous jobs. They also will able to see their address, salary, gender, ID number. That's why they will find a trusted and comfortable Maid.<br>
 
 ### Driver
-a.Finding a good driver is not easy. If someone find good and budget driver, it will be so useful for him.<be>
-b. There will be no issue for salary ,bonus or tips. Because everything will be fixed from the beginning.<be>
+a.Finding a good driver is not easy. If someone find good and budget driver, it will be so useful for him.<br>
+b. There will be no issue for salary ,bonus or tips. Because everything will be fixed from the beginning.<br>
 c.Driver will get his job by his following review. Thas why drivers will need to give a good service to get a good review.<br>
+
 ### Maid
 a. The potential maid you are bringing is a TOTAL STRANGER. As much as you think you can trust thisperson based on references, assurance by the agency, background check e.t.c, the fact remains that, you aremeeting this person for the first time, and are about to let the person into your home. Therefore, attention must be given to everything, the same way you will guard your most prized possessions, until you get to that point when you can be comfortable.<br>
 b. Every home is DIFFERENT. While experience is a bonus, please have in mind that your home is dif-ferent. For you to assume that because this person has worked in ten houses before, so she will automaticallyknow what to do and how to operate won’t be to your benefit. Your maid has to be taught.<br>
