@@ -1,5 +1,5 @@
-# [phpDox](https://phpdox.net/index.html)
-phpDox is a documentation generator for PHP projects. This includes, but is not limited to, API documentation. The main focus is on enriching the generated documentation with additional details like code coverage, complexity information and more.<br>
+[phpDocumentor](https://www.phpdoc.org)
+phpDocumentor is a documentation generator for PHP projects. This includes, but is not limited to, API documentation. The main focus is on enriching the generated documentation with additional details like code coverage, complexity information and more.<br>
 So, we use "phpDox" for our documentation tool for this project.
 ## Requirements
 * PHP Version 7.1+ (For PHP 5.5+, use phpDox 0.11.2)<br>
